@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div onmouseout="this.style.backgroundColor = 'green'" style="width: 300px; background-color:orange">
+        <p>hello im adem</p>
+        <p>hi im ahmed </p>
+        <span id="sqrt"></span><br>
+        <span id="multiply"></span>
+    </div>
+    <script>
+        //var result = confirm("do you like js")
+        //alert("hello im adem")
+        //prompt("enter your name")
+
+        const square = (x) => x * x
+        const multiply = (a, b) => a * b
+        document.getElementById("sqrt").innerHTML = square(10)
+        document.getElementById("multiply").innerText = multiply(5, 6)
+
+        function car(make, model, year, color) {
+            this.make = make
+            this.model = model
+            this.year = year
+            this.color
+            //this.getName = function () {
+            // return this.make + ' ' + this.model + ' ' + this.year +' '+this.color
+            //}
+        }
+        var c = new car("Marcades", "G class", "2012")
+        car.prototype.color = "Red"
+        car.prototype.getName = function () {
+            return this.make + '/' + this.model + '/' + this.year + '/' + this.color
+        }
+        document.write(`<h1> ${c.getName()} </h1>`)
+        // window.open("https://google.com", "google")
+        window.onload = (function () {
+            addPara();
+        })();
+        function addPara() {
+            var newPara = document.createElement("p");
+            newPara.innerHTML = "hello world ! ";
+            newPara.setAttribute("style", "color: red")
+            document.body.appendChild(newPara)
+        }   
+    </script>
+</body>
+
+</html>
